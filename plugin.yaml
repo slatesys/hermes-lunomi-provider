@@ -1,0 +1,14 @@
+name: lunomi
+kind: model-provider
+version: 1.0.0
+description: Lunomi — 1M-context uncensored open-weight FP8 models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with tool calling, automatic prefix caching, and zero data retention
+author: Lunomi
+requires_hermes: ">=0.22.5"
+provides_tools: []
+provides_hooks: []
+provides_middleware: []
+requires_env:
+  - name: LUNOMI_API_KEY
+    description: Lunomi API key (create one at https://lunomi.io/keys)
+    url: https://lunomi.io/keys
+    secret: true
