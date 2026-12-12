@@ -1,7 +1,7 @@
 name: lunomi
 kind: model-provider
 version: 1.0.0
-description: Lunomi — 1M-context uncensored open-weight FP8 models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with tool calling, automatic prefix caching, and zero data retention
+description: Lunomi — 1M-context uncensored open-weight models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with tool calling, automatic prefix caching, and no prompt or reply logging
 author: Lunomi
 requires_hermes: ">=0.22.5"
 provides_tools: []

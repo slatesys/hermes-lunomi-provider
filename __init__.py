@@ -1,8 +1,8 @@
 """Lunomi model provider plugin for Hermes Agent.
 
-Lunomi (https://lunomi.io) serves uncensored open-weight FP8 models with
+Lunomi (https://lunomi.io) serves uncensored open-weight models with
 1M-token context windows, structured tool calling, automatic prefix caching,
-and zero data retention over an OpenAI-compatible API at
+and no prompt or reply logging over an OpenAI-compatible API at
 https://api.lunomi.io/v1.
 
 What this plugin does:
@@ -52,9 +52,9 @@ lunomi_provider = ProviderProfile(
     aliases=("lunomi.io",),
     display_name="Lunomi",
     description=(
-        "Lunomi: 1M-context uncensored open-weight FP8 models "
+        "Lunomi: 1M-context uncensored open-weight models "
         "(DeepSeek V4.1 Flash, Qwen4 35B-A3B) with tool calling, "
-        "automatic prefix caching, and zero data retention"
+        "automatic prefix caching, and no prompt or reply logging"
     ),
     signup_url="https://lunomi.io/keys",
     env_vars=("LUNOMI_API_KEY", "LUNOMI_BASE_URL"),

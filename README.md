@@ -2,7 +2,11 @@
 
 Model provider plugin registering [Lunomi](https://lunomi.io) (`--provider lunomi`) in [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 
-Lunomi serves 1M-context uncensored open-weight FP8 models with structured tool calling, automatic prefix caching, and zero data retention over an OpenAI-compatible API at `https://api.lunomi.io/v1`.
+Lunomi serves 1M-context uncensored open-weight models with structured tool calling, automatic prefix caching, and no prompt or reply logging over an OpenAI-compatible API at `https://api.lunomi.io/v1`.
+
+## Context and billing
+
+Eligible GitHub signups can try the API with $0.15. A first top-up of $5 or more unlocks full 1M context. Prices are per million tokens. See [current rates](https://lunomi.io/pricing) and [limits](https://lunomi.io/docs).
 
 ## Install
 
@@ -41,7 +45,7 @@ Pricing and full endpoint docs: <https://lunomi.io/pricing> · <https://lunomi.i
 
 - Registers one declarative `ProviderProfile` (`lunomi`) at import and nothing else: no tools, hooks, middleware, commands, shell execution, local file reads, background threads, telemetry, or self-updates.
 - Prompts, tool schemas, tool results, and `LUNOMI_API_KEY` are sent directly by Hermes's own HTTP client to `https://api.lunomi.io/v1` (or `LUNOMI_BASE_URL` if overridden).
-- Lunomi operates with zero data retention (no prompt/completion logging or training); see <https://lunomi.io/privacy>.
+- Lunomi does not log prompts or replies or use them for training. Usage metadata is retained separately. See <https://lunomi.io/privacy>.
 
 ## Development & Tests
 
